@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hsvddothoang-hue.github.io/blue-rift/sitemap.xml
